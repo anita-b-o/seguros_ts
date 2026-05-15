@@ -24,7 +24,7 @@
     "react-redux": "^9.1.2"
   },
   "devDependencies": {
-    "@playwright/test": "^1.43.0",
+    "@playwright/test": "^1.60.0",
     "@vitejs/plugin-react": "^4.3.1",
     "baseline-browser-mapping": "^2.9.3",
     "vite": "^7.1.7"
